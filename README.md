@@ -1,3 +1,7 @@
+# !! INFO !!
+
+This repository has been archived, use [Flencdec](https://github.com/kuromittsu/flencdec) for newer versions.
+
 # File Encryptor
 
 ## Usage
@@ -56,11 +60,11 @@ this command will decrypt file from `encrypted_pdf.enc` to `decrypted_pdf.pdf` t
 
 ## Flags
 
-| Name                  | Use            | Type    | Default Value                       | Description                                                                                                                   |
-| --------------------- | -------------- | ------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Name                  | Use            | Type    | Default Value                        | Description                                                                                                                   |
+| --------------------- | -------------- | ------- | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
 | encrypt / decrypt key | `-key=""`      | string  | `"defaultvalue32bytes0000000000000"` | key for encrypt and decrypt **(length must either 16 / 24 / 32)**                                                             |
-| input path            | `-input=""`    | string  | `""`                                | path to file want to encrypt or decrypt                                                                                       |
-| output path           | `-output=""`   | string  | `""`                                | output folder with or without trailing slash (path to folder **WITHOUT file name and extension**)                             |
-| output file name      | `-filename=""` | string  | same to input file 'filename'       | output file name if not specified will use same file name from input                                                          |
-| output file extension | `-ext=""`      | string  | same to input file extension        | output file extension, if not specified will use same file extension from input **(REQUIRED in decrypt and WITHOUT dot (.))** |
-| delete old file       | `-del`         | boolean | false                               | if specified will delete old file (file from input)                                                                           |
+| input path            | `-input=""`    | string  | `""`                                 | path to file want to encrypt or decrypt                                                                                       |
+| output path           | `-output=""`   | string  | `""`                                 | output folder with or without trailing slash (path to folder **WITHOUT file name and extension**)                             |
+| output file name      | `-filename=""` | string  | same to input file 'filename'        | output file name if not specified will use same file name from input                                                          |
+| output file extension | `-ext=""`      | string  | same to input file extension         | output file extension, if not specified will use same file extension from input **(REQUIRED in decrypt and WITHOUT dot (.))** |
+| delete old file       | `-del`         | boolean | false                                | if specified will delete old file (file from input)                                                                           |
